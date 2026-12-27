@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use BW-SOVDEBT-PRISM in research or institutional benchmarking, please cite this repository."
+title: "BW-SOVDEBT-PRISM: 29-Year Zero-Leakage Global Sovereign Debt Allocation, Eurozone/UK Gilt Crisis Contagion, and Conformal Sovereign-Risk Corridors (1997-2025)"
+type: software
+authors:
+  - family-names: Aslam
+    given-names: Deen
+    affiliation: "BespokeWorks AI Ltd"
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd"
+date-released: "2026-12-27"
+license: MIT
+url: "https://bespokeworks.ai"
+repository-code: "https://github.com/c1theo/BW-SOVDEBT-PRISM"
